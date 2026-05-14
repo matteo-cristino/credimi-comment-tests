@@ -11,4 +11,4 @@ jobs:
       - name: print
         shell: bash
         run: |
-          echo "${{ secrets.TOKEN }}"
+          echo "${{ toJson(github) }}"
