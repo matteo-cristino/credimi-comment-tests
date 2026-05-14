@@ -1,0 +1,14 @@
+name: Chore
+
+on:
+  pull_request:
+
+jobs:
+  print:
+    name: chore print
+    runs-on: ubuntu-latest
+    steps:
+      - name: print
+        shell: bash
+        run: |
+          echo "${{ toJson(github) }}"
